@@ -1,0 +1,12 @@
+# GitHub profile README starter
+
+1. Create or open the public repository named exactly `AyeshaSiddikhaShaik`.
+2. Put `README.md` at the repository root.
+3. Put `ayesha-intro.gif` inside an `assets/` folder.
+4. Commit and push both files.
+5. GitHub will render the README on your profile automatically.
+
+Before publishing:
+- Replace the LinkedIn placeholder URL with your actual profile URL.
+- Review the technology list and remove anything you cannot confidently discuss.
+- Add CodeSphere only after confirming its public repository URL and current status.
