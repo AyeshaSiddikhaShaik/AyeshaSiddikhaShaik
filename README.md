@@ -133,6 +133,8 @@ Interested in software engineering, backend development, AI engineering and mean
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayesha-siddikha-shaik-b4212a330/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/AyeshaSiddikhaShaik)
 
 **Design with intent. Build with rigor. Improve continuously.**
